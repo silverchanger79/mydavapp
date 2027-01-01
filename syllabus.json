@@ -1,0 +1,153 @@
+{
+  "classes": [
+    {
+      "class": "1",
+      "subjects": [
+        { "name": "English", "chapters": ["Marigold / Mridang Units", "Grammar Basics", "Reading Comprehension"] },
+        { "name": "Hindi", "chapters": ["Rimjhim / Sarangi Chapters", "Varnmala Revision", "Simple Composition"] },
+        { "name": "Mathematics", "chapters": ["Shapes & Space", "Numbers 1-100", "Addition & Subtraction", "Measurement & Time"] },
+        { "name": "EVS", "chapters": ["About Me & Family", "Food, Water & Shelter", "Plants & Animals", "Safety Rules"] },
+        { "name": "Computer", "chapters": ["Parts of Computer", "Keyboard & Mouse", "Paint Basics"] },
+        { "name": "General Knowledge", "chapters": ["Colors & Shapes", "Helpers Around Us", "Festivals"] }
+      ]
+    },
+    {
+      "class": "2",
+      "subjects": [
+        { "name": "English", "chapters": ["Stories & Poems", "Nouns & Verbs Intro", "Picture Composition"] },
+        { "name": "Hindi", "chapters": ["Path & Kavita", "Matra Practice", "Vakya Rachna"] },
+        { "name": "Mathematics", "chapters": ["Place Value", "Addition & Subtraction", "Multiplication Intro", "Shapes & Patterns"] },
+        { "name": "EVS", "chapters": ["Neighbourhood", "Clothes & Houses", "Weather", "Good Habits"] },
+        { "name": "Computer", "chapters": ["Input & Output", "Using Paint", "Typing Basics"] },
+        { "name": "General Knowledge", "chapters": ["India Basics", "Sports", "Nature"] }
+      ]
+    },
+    {
+      "class": "3",
+      "subjects": [
+        { "name": "English", "chapters": ["Prose & Poetry", "Tenses Intro", "Paragraph Writing"] },
+        { "name": "Hindi", "chapters": ["Kahani & Kavita", "Vyakaran Basics", "Anuched Lekhan"] },
+        { "name": "Mathematics", "chapters": ["Numbers & Place Value", "Four Operations", "Fractions Intro", "Data Handling"] },
+        { "name": "EVS", "chapters": ["Plants & Animals", "Water & Food", "Travel & Shelter", "Community"] },
+        { "name": "Computer", "chapters": ["Operating System", "Word Processor", "Internet Intro"] },
+        { "name": "General Knowledge", "chapters": ["States of India", "Inventions", "World Landmarks"] }
+      ]
+    },
+    {
+      "class": "4",
+      "subjects": [
+        { "name": "English", "chapters": ["Literature Units", "Parts of Speech", "Letter & Story Writing"] },
+        { "name": "Hindi", "chapters": ["Gadya & Padya", "Sangya, Sarvanam, Visheshan", "Patra Lekhan"] },
+        { "name": "Mathematics", "chapters": ["Large Numbers", "Factors & Multiples", "Decimals & Fractions", "Perimeter & Area"] },
+        { "name": "EVS", "chapters": ["Ecosystems", "Farming & Water", "Mapping", "Heritage"] },
+        { "name": "Computer", "chapters": ["Memory & Storage", "Formatting Docs", "Presentations"] },
+        { "name": "General Knowledge", "chapters": ["Geography", "Famous Personalities", "Science Facts"] }
+      ]
+    },
+    {
+      "class": "5",
+      "subjects": [
+        { "name": "English", "chapters": ["Prose & Poems", "Active/Passive Intro", "Comprehension & Essays"] },
+        { "name": "Hindi", "chapters": ["Pathmala", "Muhavare & Vilom", "Nibandh Lekhan"] },
+        { "name": "Sanskrit", "chapters": ["Varnamala", "Shabdarup", "Saral Vakya"] },
+        { "name": "Mathematics", "chapters": ["Fractions & Decimals", "Percentage Intro", "Geometry & Angles", "Volume"] },
+        { "name": "EVS", "chapters": ["Human Body Systems", "Seeds & Forests", "Space & Energy", "Disaster Safety"] },
+        { "name": "Computer", "chapters": ["Software Types", "Scratch Coding", "Spreadsheets Intro"] },
+        { "name": "General Knowledge", "chapters": ["Civics Basics", "Olympics", "Space Missions"] }
+      ]
+    },
+    {
+      "class": "6",
+      "subjects": [
+        { "name": "English", "chapters": ["Honeysuckle & Pact with the Sun", "Grammar & Composition"] },
+        { "name": "Hindi", "chapters": ["Vasant", "Vyakaran"] },
+        { "name": "Sanskrit", "chapters": ["Ruchira Part 1"] },
+        { "name": "Mathematics", "chapters": ["Knowing Numbers", "Integers", "Fractions & Decimals", "Algebra", "Mensuration"] },
+        { "name": "Science", "chapters": ["Food & Components", "Materials", "Living Organisms", "Motion & Light", "Electricity"] },
+        { "name": "Social Science", "chapters": ["History", "Geography", "Civics"] },
+        { "name": "Computer", "chapters": ["HTML Basics", "Spreadsheets", "Flowcharts"] },
+        { "name": "General Knowledge", "chapters": ["Current Affairs", "World & India"] }
+      ]
+    },
+    {
+      "class": "7",
+      "subjects": [
+        { "name": "English", "chapters": ["Honeycomb & Alien Hand", "Grammar & Writing"] },
+        { "name": "Hindi", "chapters": ["Vasant", "Vyakaran"] },
+        { "name": "Sanskrit", "chapters": ["Ruchira Part 2"] },
+        { "name": "Mathematics", "chapters": ["Integers", "Fractions & Decimals", "Simple Equations", "Lines & Angles", "Triangles", "Exponents"] },
+        { "name": "Science", "chapters": ["Nutrition", "Heat", "Acids, Bases & Salts", "Respiration", "Electric Current", "Light"] },
+        { "name": "Social Science", "chapters": ["History", "Geography", "Civics"] },
+        { "name": "Computer", "chapters": ["Excel Formulas", "Cyber Safety", "Python Intro"] },
+        { "name": "General Knowledge", "chapters": ["Reasoning", "Polity & Science"] }
+      ]
+    },
+    {
+      "class": "8",
+      "subjects": [
+        { "name": "English", "chapters": ["Honeydew & It So Happened", "Grammar & Writing"] },
+        { "name": "Hindi", "chapters": ["Vasant", "Vyakaran"] },
+        { "name": "Sanskrit", "chapters": ["Ruchira Part 3"] },
+        { "name": "Mathematics", "chapters": ["Rational Numbers", "Linear Equations", "Quadrilaterals", "Squares & Cubes", "Factorisation"] },
+        { "name": "Science", "chapters": ["Force & Pressure", "Friction", "Sound", "Chemical Effects", "Light", "Reproduction"] },
+        { "name": "Social Science", "chapters": ["History", "Geography", "Civics"] },
+        { "name": "Computer", "chapters": ["Networking", "HTML & CSS", "Python Basics"] },
+        { "name": "General Knowledge", "chapters": ["Aptitude", "Economy & History"] }
+      ]
+    },
+    {
+      "class": "9",
+      "subjects": [
+        { "name": "English", "chapters": ["Beehive & Moments", "Grammar & Writing"] },
+        { "name": "Hindi", "chapters": ["Kshitij & Kritika", "Vyakaran"] },
+        { "name": "Sanskrit", "chapters": ["Shemushi Part 1"] },
+        { "name": "Mathematics", "chapters": ["Number Systems", "Polynomials", "Coordinate Geometry", "Triangles", "Circles", "Surface Areas"] },
+        { "name": "Science", "chapters": ["Matter", "Atoms & Molecules", "Cell & Tissues", "Motion, Force & Gravitation", "Work & Sound"] },
+        { "name": "Social Science", "chapters": ["History", "Geography", "Political Science", "Economics"] },
+        { "name": "Computer / IT", "chapters": ["ICT Skills", "LibreOffice / Docs", "Spreadsheets"] }
+      ]
+    },
+    {
+      "class": "10",
+      "subjects": [
+        { "name": "English", "chapters": ["First Flight & Footprints Without Feet", "Grammar & Writing"] },
+        { "name": "Hindi", "chapters": ["Kshitij & Kritika", "Vyakaran"] },
+        { "name": "Sanskrit", "chapters": ["Shemushi Part 2"] },
+        { "name": "Mathematics", "chapters": ["Real Numbers", "Polynomials", "Quadratic Equations", "AP", "Trigonometry", "Circles", "Probability"] },
+        { "name": "Science", "chapters": ["Chemical Reactions", "Acids & Metals", "Life Processes", "Control & Coordination", "Light & Electricity", "Environment"] },
+        { "name": "Social Science", "chapters": ["History", "Geography", "Democratic Politics", "Economics"] },
+        { "name": "Computer / IT", "chapters": ["DBMS", "Web Applications", "Security"] }
+      ]
+    },
+    {
+      "class": "11",
+      "subjects": [
+        { "name": "English", "chapters": ["Hornbill & Snapshots", "Writing & Grammar"] },
+        { "name": "Physics", "chapters": ["Units & Measurements", "Kinematics", "Laws of Motion", "Work & Energy", "Thermodynamics", "Waves"] },
+        { "name": "Chemistry", "chapters": ["Mole Concept", "Atomic Structure", "Periodic Table", "Chemical Bonding", "Equilibrium", "Organic Basics"] },
+        { "name": "Mathematics", "chapters": ["Sets & Functions", "Trigonometry", "Complex Numbers", "Coordinate Geometry", "Calculus Intro", "Statistics"] },
+        { "name": "Biology", "chapters": ["Diversity of Living Organisms", "Cell Structure", "Plant Physiology", "Human Physiology"] },
+        { "name": "Accountancy", "chapters": ["Introduction to Accounting", "Theory Base of Accounting", "Recording of Transactions", "Bank Reconciliation Statement", "Trial Balance & Rectification", "Financial Statements"] },
+        { "name": "Business Studies", "chapters": ["Nature & Purpose of Business", "Forms of Business Organisations", "Public, Private & Global Enterprises", "Business Services", "Emerging Modes of Business", "Sources of Business Finance"] },
+        { "name": "Economics", "chapters": ["Statistics for Economics", "Collection & Presentation of Data", "Microeconomics Intro", "Consumer Equilibrium & Demand", "Producer Behaviour & Supply"] },
+        { "name": "Computer Science", "chapters": ["Python Programming", "Data Handling", "Boolean Logic"] },
+        { "name": "Physical Education", "chapters": ["Changing Trends in PE", "Olympic Value Education", "Yoga", "Physical Fitness & Wellness"] }
+      ]
+    },
+    {
+      "class": "12",
+      "subjects": [
+        { "name": "English", "chapters": ["Flamingo & Vistas", "Writing & Reading"] },
+        { "name": "Physics", "chapters": ["Electrostatics", "Current Electricity", "Magnetism", "EMI & AC", "Optics", "Modern Physics"] },
+        { "name": "Chemistry", "chapters": ["Solutions", "Electrochemistry", "Kinetics", "d & f Block", "Coordination Compounds", "Biomolecules"] },
+        { "name": "Mathematics", "chapters": ["Relations & Functions", "Matrices & Determinants", "Calculus", "Vectors & 3D", "Probability"] },
+        { "name": "Biology", "chapters": ["Reproduction", "Genetics & Evolution", "Biotechnology", "Ecology"] },
+        { "name": "Accountancy", "chapters": ["Partnership Accounts", "Reconstitution & Dissolution of Partnership", "Accounting for Share Capital", "Debentures", "Financial Statement Analysis", "Cash Flow Statement"] },
+        { "name": "Business Studies", "chapters": ["Nature & Significance of Management", "Principles of Management", "Planning & Organising", "Staffing & Directing", "Financial Management", "Marketing Management"] },
+        { "name": "Economics", "chapters": ["National Income & Related Aggregates", "Money & Banking", "Determination of Income & Employment", "Government Budget", "Balance of Payments", "Indian Economic Development"] },
+        { "name": "Computer Science", "chapters": ["Python Functions & Files", "SQL", "Computer Networks"] },
+        { "name": "Physical Education", "chapters": ["Management of Sporting Events", "Children & Women in Sports", "Yoga & Lifestyle", "Training in Sports"] }
+      ]
+    }
+  ]
+}
