@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import ClassAccessPicker from '../../components/ClassAccessPicker';
+import ClassAccessPicker, { toAssignedClasses } from '../../components/ClassAccessPicker';
 import { WhatsApp, useContacts } from '../../components/contacts';
 import { actorFrom, api } from '../../config/api';
 import { normalizePhone } from '../../utils/phone';
@@ -30,7 +30,7 @@ export default function TeachersManagePage(props: AdminPageProps) {
     if (!classes.length) return setError('Add at least one class.');
     const ok = await run(() => api.addTeacher({
       teacher_id: form.teacher_id.trim(), name: form.name.trim(), password: form.password,
-      assigned_classes: classes.join(', '), phone,
+      assigned_classes: toAssignedClasses(classes), phone,
     }, actorFrom(session)), 'Teacher created');
     if (ok) {
       setChanged((c) => ({ ...c, [norm(form.teacher_id)]: phone }));
@@ -44,8 +44,9 @@ export default function TeachersManagePage(props: AdminPageProps) {
     // A blank number box keeps the saved number.
     const phone = normalizePhone(edit.phone);
     if (phone === null) return setError(badPhone);
+    if (!edit.classes.length) return setError('Add at least one class.');
     const ok = await run(() => api.updateTeacherAccess({
-      teacher_id: edit.id, assigned_classes: edit.classes.join(', '), ...(phone ? { phone } : {}),
+      teacher_id: edit.id, assigned_classes: toAssignedClasses(edit.classes), ...(phone ? { phone } : {}),
     }, actorFrom(session)), 'Access updated');
     if (ok) {
       if (phone) setChanged((c) => ({ ...c, [norm(edit.id)]: phone }));
@@ -66,7 +67,7 @@ export default function TeachersManagePage(props: AdminPageProps) {
       <form onSubmit={create} className="glass grid gap-3 p-4 sm:grid-cols-2">
         {field('teacher_id', 'Teacher ID')}{field('name', 'Name')}
         {field('password', 'Password (8 or more)', 'password')}{field('phone', 'WhatsApp number (optional)', 'tel')}
-        <div className="sm:col-span-2"><ClassAccessPicker value={classes} onChange={setClasses} /></div>
+        <div className="sm:col-span-2"><ClassAccessPicker value={classes} onChange={setClasses} timetable={data?.timetable} /></div>
         <button className="btn-primary sm:col-span-2" disabled={busy}>Create teacher</button>
       </form>
       {!edit && <ErrorNote text={error} />}
@@ -78,7 +79,7 @@ export default function TeachersManagePage(props: AdminPageProps) {
             <WhatsApp phone={phoneOf(t.teacher_id)} name={t.name} />
             <button className="btn-soft" onClick={() => { setError(''); setEdit({
               id: String(t.teacher_id), name: t.name, phone: '',
-              classes: String(t.assigned_classes).split(',').map((c) => c.trim()).filter(Boolean),
+              classes: toAssignedClasses(String(t.assigned_classes ?? '').split(',')).split(',').filter(Boolean),
             }); }}>Edit Access</button>
           </li>
         ))}
@@ -86,9 +87,9 @@ export default function TeachersManagePage(props: AdminPageProps) {
       {edit && (
         <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-brand-deep/40 p-4">
           <form onSubmit={saveAccess} role="dialog" aria-modal="true" aria-label={`Edit access for ${edit.name}`}
-            onKeyDown={(e) => e.key === 'Escape' && setEdit(null)} className="glass w-full max-w-md space-y-3 bg-white/95 p-5">
+            onKeyDown={(e) => e.key === 'Escape' && setEdit(null)} className="glass max-h-full w-full max-w-md space-y-3 overflow-y-auto bg-white/95 p-5">
             <h3 className="text-xl">Edit access: {edit.name}</h3>
-            <ClassAccessPicker value={edit.classes} onChange={(c) => setEdit({ ...edit, classes: c })} />
+            <ClassAccessPicker value={edit.classes} onChange={(c) => setEdit({ ...edit, classes: c })} timetable={data?.timetable} />
             <label className="block font-bold">New WhatsApp number (blank keeps the current one)
               <input className="field" type="tel" autoFocus value={edit.phone} onChange={(e) => setEdit({ ...edit, phone: e.target.value })} />
             </label>
