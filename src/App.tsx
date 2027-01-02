@@ -7,7 +7,7 @@ import { ToastProvider } from './components/Toast';
 import { api, type AuthSession } from './config/api';
 import Feedback from './pages/FeedbackPage';
 import WelcomePage from './pages/WelcomePage';
-import AdminDashboard from './pages/admin/AdminDashboard';
+import AdminDashboard from './pages/admin/Dashboard';
 import AllRosters from './pages/admin/AllRostersPage';
 import BooksManage from './pages/admin/BooksManagePage';
 import AdminAttendance from './pages/admin/ManualAttendancePage';
@@ -35,7 +35,7 @@ import TeacherAttendance from './pages/teacher/ManualAttendancePage';
 import MyClasses from './pages/teacher/MyClassesPage';
 import TeacherOcr from './pages/teacher/OcrAttendancePage';
 import PostNotice from './pages/teacher/PostNoticePage';
-import TeacherDashboard from './pages/teacher/TeacherDashboard';
+import TeacherDashboard from './pages/teacher/Dashboard';
 import type { AllData, Role } from './types';
 
 /** Secrets and phone numbers never enter app state, even if the server still sends them. */
